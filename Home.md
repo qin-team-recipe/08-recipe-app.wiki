@@ -2,6 +2,7 @@ Welcome to the 08-recipe-app wiki!
 
 
 ## 体制
+### 構成
 - [コータロー](https://qinsalon.slack.com/archives/C05964ADVK5/p1684898790133349)
 - [Tたけ](https://qinsalon.slack.com/archives/C05964ADVK5/p1684903568679819)
 - [ヤス](https://qinsalon.slack.com/archives/C05964ADVK5/p1684926074449949)
@@ -10,6 +11,9 @@ Welcome to the 08-recipe-app wiki!
 - [murata](https://qinsalon.slack.com/archives/C05964ADVK5/p1684974793444979)
 - [ツキヤ](https://qinsalon.slack.com/archives/C05964ADVK5/p1691412638593669)
 - [hiroki](https://qinsalon.slack.com/archives/C05964ADVK5/p1691415118133829)
+### 他
+- [各人のソーシャルスタイル](https://qinsalon.slack.com/archives/C05964ADVK5/p1689077807109249)
+
 
 ## 決めてはないけど今のところ醸造されているチームの雰囲気
 - 皆仕事で忙しいからお互い尊重しよう
