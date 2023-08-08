@@ -11,8 +11,29 @@ Welcome to the 08-recipe-app wiki!
 - [ツキヤ](https://qinsalon.slack.com/archives/C05964ADVK5/p1691412638593669)
 - [hiroki](https://qinsalon.slack.com/archives/C05964ADVK5/p1691415118133829)
 
-## 会議体
-### 実施内容
+## コミュニケーション
+### 前提
+- 今ある形が正や絶対ではないのでみなさんの希望に合わせてやりやすいように変えていきましょう
+### 日頃のやりとり
+#### slack
+- #チーム開発-レシピアプリ08:事務連絡など開発関係以外
+- #チーム開発-レシピアプリ08_develop:開発関係
+
+#### ドキュメンテーション
+##### 前提
+- githubのissueとPRやmarkdownで必要事項は記載している
+- notionのワークスペースも作成しているが動きがまりなし
+##### 各種資料情報
+- タスク管理
+   - githubのissue
+- プランニング・スケジュール把握
+   - notionのプロジェクト
+- 設計関係
+   - テーブル設計（残提案）
+     - [スプシ](https://docs.google.com/spreadsheets/d/1p-KXl4vXPuQkofHqP_nHBnhdNLrpUQYqXtiZf8mM9_U/edit?usp=sharing)
+
+### 会議体
+#### 実施内容
 　1. 火21時　定例
   - 目的： 
     - PRやIssueの滞留解消
@@ -23,6 +44,6 @@ Welcome to the 08-recipe-app wiki!
     - 火曜の定例のみでは開発速度が上がらないので、各自相談事項があったら確認する場
     - 火曜の定例の目的を果たすこともある
   - 参加必須度：任意
-### 補足
+#### 補足
 - 会議はoviceで実施
 - なるべく多くの人が参加できた方がいいので不参加が続くより日時変更希望を出してほしいです
