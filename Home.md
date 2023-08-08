@@ -1,7 +1,7 @@
 Welcome to the 08-recipe-app wiki!
 
 
-## 体制（自己紹介のリンク）
+## 体制
 - [コータロー](https://qinsalon.slack.com/archives/C05964ADVK5/p1684898790133349)
 - [Tたけ](https://qinsalon.slack.com/archives/C05964ADVK5/p1684903568679819)
 - [ヤス](https://qinsalon.slack.com/archives/C05964ADVK5/p1684926074449949)
