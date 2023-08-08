@@ -19,19 +19,6 @@ Welcome to the 08-recipe-app wiki!
 - #チーム開発-レシピアプリ08:事務連絡など開発関係以外
 - #チーム開発-レシピアプリ08_develop:開発関係
 
-#### ドキュメンテーション
-##### 前提
-- githubのissueとPRやmarkdownで必要事項は記載している
-- notionのワークスペースも作成しているが動きがまりなし
-##### 各種資料情報
-- タスク管理
-   - githubのissue
-- プランニング・スケジュール把握
-   - notionのプロジェクト
-- 設計関係
-   - テーブル設計（残提案）
-     - [スプシ](https://docs.google.com/spreadsheets/d/1p-KXl4vXPuQkofHqP_nHBnhdNLrpUQYqXtiZf8mM9_U/edit?usp=sharing)
-
 ### 会議体
 #### 実施内容
 　1. 火21時　定例
@@ -47,3 +34,17 @@ Welcome to the 08-recipe-app wiki!
 #### 補足
 - 会議はoviceで実施
 - なるべく多くの人が参加できた方がいいので不参加が続くより日時変更希望を出してほしいです
+
+
+### ドキュメンテーション
+#### 前提
+- githubのissueとPRやmarkdownで必要事項は記載している
+- notionのワークスペースも作成しているが動きがまりなし
+#### 各種資料情報
+- タスク管理
+   - githubのissue
+- プランニング・スケジュール把握
+   - notionのプロジェクト
+- 設計関係
+   - テーブル設計（残提案）
+     - [スプシ](https://docs.google.com/spreadsheets/d/1p-KXl4vXPuQkofHqP_nHBnhdNLrpUQYqXtiZf8mM9_U/edit?usp=sharing)
