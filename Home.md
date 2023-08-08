@@ -42,9 +42,14 @@ Welcome to the 08-recipe-app wiki!
 - notionのワークスペースも作成しているが動きがまりなし
 #### 各種資料情報
 - タスク管理
-   - githubのissue
+  - githubのissue
 - プランニング・スケジュール把握
-   - notionのプロジェクト
+  - notionのプロジェクト
 - 設計関係
-   - テーブル設計（残提案）
-     - [スプシ](https://docs.google.com/spreadsheets/d/1p-KXl4vXPuQkofHqP_nHBnhdNLrpUQYqXtiZf8mM9_U/edit?usp=sharing)
+  - テーブル設計（残提案）
+    - [スプシ](https://docs.google.com/spreadsheets/d/1p-KXl4vXPuQkofHqP_nHBnhdNLrpUQYqXtiZf8mM9_U/edit?usp=sharing)
+  - モジュール設計
+    - リポジトリトップのreadme.md
+- その他開発関係
+  - 環境立ち上げ方法
+    - リポジトリトップのreadme.md
