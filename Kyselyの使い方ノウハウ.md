@@ -11,7 +11,7 @@
    - 詳細は[Kyselyのgithubのrecipe)(https://github.com/kysely-org/kysely/blob/master/site/docs/recipes/relations.md)にも記載
 
 ```
-import { jsonArrayFrom } from "kysely/helpers/mysql";←コレ！！
+import { jsonArrayFrom } from "kysely/helpers/mysql";←コレ要記載！！
 
 import { db } from "@/lib/kysely";
 
