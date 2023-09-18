@@ -1,16 +1,17 @@
 ### 構文の書き方 [公式のdoc](https://kysely.dev/docs/intro)を読んでもすぐ見つからなかった点など
-- countの構文
+#### countの構文
   - https://zenn.dev/coji/articles/df5468758c18ec
 
-- where句でlike operatorの使い方
+#### where句でlike operatorの使い方
   - [API docのwhereの説明の最後の方にかかれています](https://kysely-org.github.io/kysely-apidoc/interfaces/WhereInterface.html#where) 
   - 「like」は小文字で書く必要あり
 
-- 親子テーブルのまとめてデータを取得する書き方
+#### 親子テーブルのまとめてデータを取得する書き方
    - [Document](https://kysely.dev/docs/examples/SELECT/nested-array)のExample>Select>NestedArrayにクエリ文が書かれていますが、下記例のように"kyseley/helper/mysql"のimportが必要なのが書かれていないのでこの場で共有。
    - 詳細は[Kyselyのgithubのrecipe)(https://github.com/kysely-org/kysely/blob/master/site/docs/recipes/relations.md)にも記載
-  ```
-import { jsonArrayFrom } from "kysely/helpers/mysql";
+
+```
+import { jsonArrayFrom } from "kysely/helpers/mysql";←コレ！！
 
 import { db } from "@/lib/kysely";
 
@@ -62,7 +63,7 @@ export async function getRecipeById(id: string) {
     .where("Recipe.isPublic", "=", 1)
     .where("Recipe.deletedAt", "is", null);
 }
-  ```
+```
 
 ### クエリログのはきだし
 -　[#109](https://github.com/qin-team-recipe/08-recipe-app/pull/109)
