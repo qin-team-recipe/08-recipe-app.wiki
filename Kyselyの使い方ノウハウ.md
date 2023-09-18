@@ -16,6 +16,7 @@ import { jsonArrayFrom } from "kysely/helpers/mysql";←コレ！！
 import { db } from "@/lib/kysely";
 
 export async function getRecipeById(id: string) {
+　　　　// これでレシピデータを1件とったら、それに紐づく、別テーブルの材料、作り方、リンク、シェフが紐づけてとってこれる
   return db
     .selectFrom("Recipe")
     .selectAll("Recipe")
