@@ -6,5 +6,63 @@
   - [API docのwhereの説明の最後の方にかかれています](https://kysely-org.github.io/kysely-apidoc/interfaces/WhereInterface.html#where) 
   - 「like」は小文字で書く必要あり
 
+- 親子テーブルのまとめてデータを取得する書き方
+   - [Document](https://kysely.dev/docs/examples/SELECT/nested-array)のExample>Select>NestedArrayにクエリ文が書かれていますが、下記例のように"kyseley/helper/mysql"のimportが必要なのが書かれていないのでこの場で共有。
+   - 詳細は[Kyselyのgithubのrecipe)(https://github.com/kysely-org/kysely/blob/master/site/docs/recipes/relations.md)にも記載
+  ```
+import { jsonArrayFrom } from "kysely/helpers/mysql";
+
+import { db } from "@/lib/kysely";
+
+export async function getRecipeById(id: string) {
+  return db
+    .selectFrom("Recipe")
+    .selectAll("Recipe")
+    .select((eb) => [
+      jsonArrayFrom(
+        eb
+          .selectFrom("User")
+          .select(["User.id", "User.name"])
+          .whereRef("User.id", "=", "Recipe.userId")
+          .where("User.deletedAt", "is", null),
+      ).as("User"),
+      jsonArrayFrom(
+        eb
+          .selectFrom("RecipeImage")
+          .select(["RecipeImage.id", "RecipeImage.imgSrc", "RecipeImage.sort"])
+          .whereRef("RecipeImage.recipeId", "=", "Recipe.id")
+          .where("RecipeImage.deletedAt", "is", null)
+          .orderBy("RecipeImage.sort", "asc"),
+      ).as("RecipeImage"),
+      jsonArrayFrom(
+        eb
+          .selectFrom("RecipeIngredient")
+          .select(["RecipeIngredient.id", "RecipeIngredient.name", "RecipeIngredient.sort"])
+          .whereRef("RecipeIngredient.recipeId", "=", "Recipe.id")
+          .where("RecipeIngredient.deletedAt", "is", null)
+          .orderBy("RecipeIngredient.sort", "asc"),
+      ).as("RecipeIngredient"),
+      jsonArrayFrom(
+        eb
+          .selectFrom("RecipeCookingProcedure")
+          .select(["RecipeCookingProcedure.id", "RecipeCookingProcedure.name", "RecipeCookingProcedure.sort"])
+          .whereRef("RecipeCookingProcedure.recipeId", "=", "Recipe.id")
+          .where("RecipeCookingProcedure.deletedAt", "is", null)
+          .orderBy("RecipeCookingProcedure.sort", "asc"),
+      ).as("RecipeCookingProcedure"),
+      jsonArrayFrom(
+        eb
+          .selectFrom("RecipeLink")
+          .select(["RecipeLink.id", "RecipeLink.url", "RecipeLink.category", "RecipeLink.sort"])
+          .whereRef("RecipeLink.recipeId", "=", "Recipe.id")
+          .where("RecipeLink.deletedAt", "is", null)
+          .orderBy("RecipeLink.sort", "asc"),
+      ).as("RecipeLink"),
+    ])
+    .where("Recipe.isPublic", "=", 1)
+    .where("Recipe.deletedAt", "is", null);
+}
+  ```
+
 ### クエリログのはきだし
 -　[#109](https://github.com/qin-team-recipe/08-recipe-app/pull/109)
