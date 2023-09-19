@@ -9,7 +9,7 @@
 #### 親子テーブルのまとめてデータを取得する書き方
    - [Document](https://kysely.dev/docs/examples/SELECT/nested-array)のExample>Select>NestedArrayにクエリ文が書かれていますが、下記例のように"kyseley/helper/mysql"のimportが必要な点がDocumentに書かれていないのでこの場で共有。
    - import元の「kyseley/helper/mysql」が補完でも出てこなかった。
-   - NestedArrayに関するさらなる詳細は、[Kyselyのgithubのrecipe)(https://github.com/kysely-org/kysely/blob/master/site/docs/recipes/relations.md)に記載
+   - NestedArrayに関するさらなる詳細は、[Kyselyのgithubのrecipe](https://github.com/kysely-org/kysely/blob/master/site/docs/recipes/relations.md)に記載
 
 ```
 import { jsonArrayFrom } from "kysely/helpers/mysql";←コレ要記載！！補完で出てこないので注意。
