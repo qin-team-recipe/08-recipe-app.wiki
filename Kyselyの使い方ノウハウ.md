@@ -24,6 +24,7 @@ export async function getRecipeById(id: string) {
     .selectFrom("Recipe")
     .selectAll("Recipe")
     .select((eb) => [
+      //紐づくUser取得
       jsonArrayFrom(
         eb
           .selectFrom("User")
@@ -31,6 +32,7 @@ export async function getRecipeById(id: string) {
           .whereRef("User.id", "=", "Recipe.userId")
           .where("User.deletedAt", "is", null),
       ).as("User"),
+      //紐づくRecipeImage取得
       jsonArrayFrom(
         eb
           .selectFrom("RecipeImage")
@@ -39,6 +41,7 @@ export async function getRecipeById(id: string) {
           .where("RecipeImage.deletedAt", "is", null)
           .orderBy("RecipeImage.sort", "asc"),
       ).as("RecipeImage"),
+      //紐づくRecipeIngredient取得
       jsonArrayFrom(
         eb
           .selectFrom("RecipeIngredient")
@@ -47,6 +50,7 @@ export async function getRecipeById(id: string) {
           .where("RecipeIngredient.deletedAt", "is", null)
           .orderBy("RecipeIngredient.sort", "asc"),
       ).as("RecipeIngredient"),
+      //紐づくRecipeCookingProcedure取得
       jsonArrayFrom(
         eb
           .selectFrom("RecipeCookingProcedure")
@@ -55,6 +59,7 @@ export async function getRecipeById(id: string) {
           .where("RecipeCookingProcedure.deletedAt", "is", null)
           .orderBy("RecipeCookingProcedure.sort", "asc"),
       ).as("RecipeCookingProcedure"),
+      //紐づくRecipeLink取得
       jsonArrayFrom(
         eb
           .selectFrom("RecipeLink")
