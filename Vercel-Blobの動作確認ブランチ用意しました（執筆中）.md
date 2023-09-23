@@ -1,0 +1,18 @@
+### ブランチ
+feature/kimura0603/vercel-blob-trial
+
+### vercel blobに必要な下準備
+1. Vercelのログイン（未登録なら新規登録）やverce blobのストレージ作成
+下記の「１. Create a Blob Store」
+https://vercel.com/docs/storage/vercel-blob/quickstart#create-a-blob-store
+
+2.パッケージvercelのインストール
+```
+pnpm install
+```
+
+3.VercelのサイトのVercelBlobの管理画面から、下記のピンクの箇所の環境変数をコピーして.envに貼り付ける
+![スクリーンショット 2023-09-23 7 01 10のコピー](https://github.com/qin-team-recipe/08-recipe-app/assets/25321850/c98cfcc5-1a69-4f45-839b-6c19a7f23425)
+
+4.下記画面にアクセスして、画面に画像のアップ、画像のストレージからの取得が試せます  
+http://localhost:3000/vercel-blob/avatar/get-blob
