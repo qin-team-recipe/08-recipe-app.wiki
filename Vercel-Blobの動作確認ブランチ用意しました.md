@@ -1,4 +1,4 @@
-### ブランチ
+### ブランチ名
 feature/kimura0603/vercel-blob-trial
 
 ### vercel blobに必要な下準備
