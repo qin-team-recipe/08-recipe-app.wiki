@@ -1,5 +1,5 @@
 ### ブランチ名
-feature/kimura0603/vercel-blob-trial
+[feature/kimura0603/vercel-blob-trial](https://github.com/qin-team-recipe/08-recipe-app/tree/feature/kimura0603/vercel-blob-trial)
 
 ### vercel blobに必要な下準備
 1. Vercelのログイン（未登録なら新規登録）やverce blobのストレージ作成
