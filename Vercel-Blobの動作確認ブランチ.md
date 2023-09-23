@@ -9,8 +9,8 @@
 2. Vercelのログイン（未登録なら新規登録）やVercel Blobのストレージ作成
 下記の「１. Create a Blob Store」の内容どおりやればOK
 https://vercel.com/docs/storage/vercel-blob/quickstart#create-a-blob-store
-
-3. パッケージvercelのインストール
+ 
+3. パッケージvercelのインストール  
 package.jsonに"@vercel/blob"はかかれているので、pnpm installのみで"@vercel/blob"入る想定  
 ```
 pnpm install
