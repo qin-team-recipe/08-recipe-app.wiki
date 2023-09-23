@@ -11,6 +11,7 @@
 https://vercel.com/docs/storage/vercel-blob/quickstart#create-a-blob-store
 
 3. パッケージvercelのインストール
+package.jsonに"@vercel/blob"はかかれているので、pnpm installのみで"@vercel/blob"入る想定  
 ```
 pnpm install
 ```
